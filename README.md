@@ -29,10 +29,16 @@ npx playwright install --with-deps chromium
 
 ## Run Tests
 
-Run the complete test suite:
+Run all Playwright tests:
 
 ```powershell
-npm playwright test
+npx playwright test
+```
+
+Alternatively, use the npm test script:
+
+```powershell
+npm test
 ```
 
 Run a specific test file:
