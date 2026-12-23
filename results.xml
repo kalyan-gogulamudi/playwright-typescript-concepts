@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="4" errors="0" time="0.061704000000000064">
+<testsuite name="paramtest1.spec.ts" timestamp="2026-12-20T17:04:19.180Z" hostname="chromium" tests="4" failures="0" skipped="4" time="0" errors="0">
+<testcase name="Searching tems › search test for laptop" classname="paramtest1.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Searching tems › search test for Gift card" classname="paramtest1.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Searching tems › search test for smartphone" classname="paramtest1.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Searching tems › search test for monitor" classname="paramtest1.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
